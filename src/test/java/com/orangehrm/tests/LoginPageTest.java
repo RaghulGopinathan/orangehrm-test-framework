@@ -16,14 +16,25 @@ public class LoginPageTest extends BaseClass {
     }
 
     @Test(priority = 1)
-    public void verifyLoginTest(){
-        loginPage.login(prop.getProperty("username"),prop.getProperty("password"));
+    public void verifyPageTitle(){
+        Assert.assertTrue(loginPage.getPageTitle());
     }
 
     @Test(priority = 2)
+    public void verifyLoginTest(){
+        loginPage.login(prop.getProperty("username"),prop.getProperty("password"));
+
+    }
+
+    @Test(priority = 3)
+    public void verifyLogoutTest(){
+        loginPage.logout(prop.getProperty("username"),prop.getProperty("password"));
+    }
+
+    @Test(priority = 4)
     public void verifyInvalidLoginTest(){
         boolean isInvalidLogin = loginPage.invalidLogin(prop.getProperty("username"),prop.getProperty("password")+"1");
-        Assert.assertTrue(isInvalidLogin,"Error message validated");
+        Assert.assertTrue(isInvalidLogin,"Validation Failed!");
     }
 
 }

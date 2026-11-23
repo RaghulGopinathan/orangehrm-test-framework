@@ -31,12 +31,12 @@ public class BaseClass {
         prop = new Properties();
         FileInputStream fileInputStream = new FileInputStream("src/main/resources/config.properties");
         prop.load(fileInputStream);
-        logger.info("Properties file Loaded for "+this.getClass().getSimpleName());
+        logger.info("Properties file loaded successfully!");
     }
 
     @BeforeMethod
     public void setup() throws IOException {
-        logger.info("Thread created for "+this.getClass().getSimpleName()+",Thread Id: "+Thread.currentThread().threadId());
+        logger.info("Thread created for "+this.getClass().getSimpleName()+",Id: "+Thread.currentThread().threadId());
         launchBrowser();
         configBrowser();
         staticWait(5);
@@ -57,7 +57,7 @@ public class BaseClass {
             driver.set(new EdgeDriver());
         }
         setActionDriver(new ActionDriver(getDriver()));
-        logger.info("Browser Launched for "+this.getClass().getSimpleName());
+        logger.info("Browser Launch completed for "+this.getClass().getSimpleName());
     }
 
     private void configBrowser(){
