@@ -1,21 +1,100 @@
-2026-11-20 10:31:27 [main] INFO  com.orangehrm.base.BaseClass - Properties file Loaded for BasicTest
-2026-11-20 10:31:27 [TestNG-test-OrangeHRMTest-1] INFO  com.orangehrm.base.BaseClass - Thread created for BasicTest,Thread Id: 45
-2026-11-20 10:31:27 [TestNG-test-OrangeHRMTest-3] INFO  com.orangehrm.base.BaseClass - Thread created for LoginPageTest,Thread Id: 47
-2026-11-20 10:31:27 [TestNG-test-OrangeHRMTest-2] INFO  com.orangehrm.base.BaseClass - Thread created for HomePageTest,Thread Id: 46
-2026-11-20 10:31:27 [TestNG-test-OrangeHRMTest-4] INFO  com.orangehrm.base.BaseClass - Thread created for LoginPageTest,Thread Id: 48
-2026-11-20 10:31:36 [TestNG-test-OrangeHRMTest-3] INFO  com.orangehrm.base.BaseClass - Browser Launched for LoginPageTest
-2026-11-20 10:31:36 [TestNG-test-OrangeHRMTest-4] INFO  com.orangehrm.base.BaseClass - Browser Launched for LoginPageTest
-2026-11-20 10:31:36 [TestNG-test-OrangeHRMTest-1] INFO  com.orangehrm.base.BaseClass - Browser Launched for BasicTest
-2026-11-20 10:31:36 [TestNG-test-OrangeHRMTest-2] INFO  com.orangehrm.base.BaseClass - Browser Launched for HomePageTest
-2026-11-20 10:31:54 [TestNG-test-OrangeHRMTest-4] INFO  com.orangehrm.base.BaseClass - Browser Configuration complete for LoginPageTest
-2026-11-20 10:31:54 [TestNG-test-OrangeHRMTest-1] INFO  com.orangehrm.base.BaseClass - Browser Configuration complete for BasicTest
-2026-11-20 10:31:58 [TestNG-test-OrangeHRMTest-2] INFO  com.orangehrm.base.BaseClass - Browser Configuration complete for HomePageTest
-2026-11-20 10:31:59 [TestNG-test-OrangeHRMTest-4] INFO  com.orangehrm.base.BaseClass - Webdriver setup completed for LoginPageTest
-2026-11-20 10:31:59 [TestNG-test-OrangeHRMTest-1] INFO  com.orangehrm.base.BaseClass - Webdriver setup completed for BasicTest
-2026-11-20 10:31:59 [TestNG-test-OrangeHRMTest-1] INFO  com.orangehrm.base.BaseClass - Teardown completed for BasicTest
-2026-11-20 10:32:02 [TestNG-test-OrangeHRMTest-4] INFO  com.orangehrm.base.BaseClass - Teardown completed for LoginPageTest
-2026-11-20 10:32:03 [TestNG-test-OrangeHRMTest-2] INFO  com.orangehrm.base.BaseClass - Webdriver setup completed for HomePageTest
-2026-11-20 10:32:04 [TestNG-test-OrangeHRMTest-3] INFO  com.orangehrm.base.BaseClass - Browser Configuration complete for LoginPageTest
-2026-11-20 10:32:06 [TestNG-test-OrangeHRMTest-2] INFO  com.orangehrm.base.BaseClass - Teardown completed for HomePageTest
-2026-11-20 10:32:09 [TestNG-test-OrangeHRMTest-3] INFO  com.orangehrm.base.BaseClass - Webdriver setup completed for LoginPageTest
-2026-11-20 10:32:09 [TestNG-test-OrangeHRMTest-3] INFO  com.orangehrm.base.BaseClass - Teardown completed for LoginPageTest
+2026-11-22 13:43:54 [main] INFO  com.orangehrm.base.BaseClass - Properties file loaded successfully!
+2026-11-22 13:43:55 [TestNG-test-OrangeHRMTest-1] INFO  com.orangehrm.base.BaseClass - Thread created for HomePageTest,Id: 55
+2026-11-22 13:43:55 [TestNG-test-OrangeHRMTest-2] INFO  com.orangehrm.base.BaseClass - Thread created for LoginPageTest,Id: 56
+2026-11-22 13:43:55 [TestNG-test-OrangeHRMTest-5] INFO  com.orangehrm.base.BaseClass - Thread created for LoginPageTest,Id: 59
+2026-11-22 13:43:55 [TestNG-test-OrangeHRMTest-4] INFO  com.orangehrm.base.BaseClass - Thread created for LoginPageTest,Id: 58
+2026-11-22 13:43:55 [TestNG-test-OrangeHRMTest-3] INFO  com.orangehrm.base.BaseClass - Thread created for LoginPageTest,Id: 57
+2026-11-22 13:43:57 [TestNG-test-OrangeHRMTest-4] INFO  com.orangehrm.base.BaseClass - ActionDriver initialization completed
+2026-11-22 13:43:57 [TestNG-test-OrangeHRMTest-5] INFO  com.orangehrm.base.BaseClass - ActionDriver initialization completed
+2026-11-22 13:43:57 [TestNG-test-OrangeHRMTest-4] INFO  com.orangehrm.base.BaseClass - Browser Launch completed for LoginPageTest
+2026-11-22 13:43:57 [TestNG-test-OrangeHRMTest-5] INFO  com.orangehrm.base.BaseClass - Browser Launch completed for LoginPageTest
+2026-11-22 13:43:57 [TestNG-test-OrangeHRMTest-1] INFO  com.orangehrm.base.BaseClass - ActionDriver initialization completed
+2026-11-22 13:43:57 [TestNG-test-OrangeHRMTest-1] INFO  com.orangehrm.base.BaseClass - Browser Launch completed for HomePageTest
+2026-11-22 13:43:57 [TestNG-test-OrangeHRMTest-2] INFO  com.orangehrm.base.BaseClass - ActionDriver initialization completed
+2026-11-22 13:43:57 [TestNG-test-OrangeHRMTest-2] INFO  com.orangehrm.base.BaseClass - Browser Launch completed for LoginPageTest
+2026-11-22 13:43:57 [TestNG-test-OrangeHRMTest-3] INFO  com.orangehrm.base.BaseClass - ActionDriver initialization completed
+2026-11-22 13:43:57 [TestNG-test-OrangeHRMTest-3] INFO  com.orangehrm.base.BaseClass - Browser Launch completed for LoginPageTest
+2026-11-22 13:44:02 [TestNG-test-OrangeHRMTest-4] INFO  com.orangehrm.base.BaseClass - Browser Configuration complete for LoginPageTest
+2026-11-22 13:44:03 [TestNG-test-OrangeHRMTest-5] INFO  com.orangehrm.base.BaseClass - Browser Configuration complete for LoginPageTest
+2026-11-22 13:44:03 [TestNG-test-OrangeHRMTest-1] INFO  com.orangehrm.base.BaseClass - Browser Configuration complete for HomePageTest
+2026-11-22 13:44:03 [TestNG-test-OrangeHRMTest-2] INFO  com.orangehrm.base.BaseClass - Browser Configuration complete for LoginPageTest
+2026-11-22 13:44:03 [TestNG-test-OrangeHRMTest-3] INFO  com.orangehrm.base.BaseClass - Browser Configuration complete for LoginPageTest
+2026-11-22 13:44:07 [TestNG-test-OrangeHRMTest-4] INFO  com.orangehrm.base.BaseClass - Webdriver setup completed for LoginPageTest
+2026-11-22 13:44:07 [TestNG-test-OrangeHRMTest-4] INFO  com.orangehrm.base.BaseClass - Waiting for the element 'username' to be visible...
+2026-11-22 13:44:07 [TestNG-test-OrangeHRMTest-4] INFO  com.orangehrm.base.BaseClass - Border applied for the element 'username'
+2026-11-22 13:44:07 [TestNG-test-OrangeHRMTest-4] INFO  com.orangehrm.base.BaseClass - Entered Text for the element 'username'
+2026-11-22 13:44:08 [TestNG-test-OrangeHRMTest-4] INFO  com.orangehrm.base.BaseClass - Waiting for the element 'password' to be visible...
+2026-11-22 13:44:08 [TestNG-test-OrangeHRMTest-4] INFO  com.orangehrm.base.BaseClass - Border applied for the element 'password'
+2026-11-22 13:44:08 [TestNG-test-OrangeHRMTest-4] INFO  com.orangehrm.base.BaseClass - Entered Text for the element 'password'
+2026-11-22 13:44:08 [TestNG-test-OrangeHRMTest-5] INFO  com.orangehrm.base.BaseClass - Webdriver setup completed for LoginPageTest
+2026-11-22 13:44:08 [TestNG-test-OrangeHRMTest-5] INFO  com.orangehrm.base.BaseClass - Waiting for the element 'username' to be visible...
+2026-11-22 13:44:08 [TestNG-test-OrangeHRMTest-4] INFO  com.orangehrm.base.BaseClass - Waiting for the element 'Login' to be clickable...
+2026-11-22 13:44:08 [TestNG-test-OrangeHRMTest-1] INFO  com.orangehrm.base.BaseClass - Webdriver setup completed for HomePageTest
+2026-11-22 13:44:08 [TestNG-test-OrangeHRMTest-2] INFO  com.orangehrm.base.BaseClass - Webdriver setup completed for LoginPageTest
+2026-11-22 13:44:08 [TestNG-test-OrangeHRMTest-5] INFO  com.orangehrm.base.BaseClass - Border applied for the element 'username'
+2026-11-22 13:44:08 [TestNG-test-OrangeHRMTest-4] INFO  com.orangehrm.base.BaseClass - Border applied for the element 'Login'
+2026-11-22 13:44:08 [TestNG-test-OrangeHRMTest-1] INFO  com.orangehrm.base.BaseClass - Waiting for the element 'username' to be visible...
+2026-11-22 13:44:08 [TestNG-test-OrangeHRMTest-4] INFO  com.orangehrm.base.BaseClass - The element Login is clicked.
+2026-11-22 13:44:08 [TestNG-test-OrangeHRMTest-2] INFO  com.orangehrm.base.BaseClass - Waiting for the element 'Login' to be visible...
+2026-11-22 13:44:08 [TestNG-test-OrangeHRMTest-1] INFO  com.orangehrm.base.BaseClass - Border applied for the element 'username'
+2026-11-22 13:44:08 [TestNG-test-OrangeHRMTest-4] INFO  com.orangehrm.base.BaseClass - Border applied for the element 'Login'
+2026-11-22 13:44:08 [TestNG-test-OrangeHRMTest-5] INFO  com.orangehrm.base.BaseClass - Entered Text for the element 'username'
+2026-11-22 13:44:08 [TestNG-test-OrangeHRMTest-2] INFO  com.orangehrm.base.BaseClass - Border applied for the element 'Login'
+2026-11-22 13:44:08 [TestNG-test-OrangeHRMTest-3] INFO  com.orangehrm.base.BaseClass - Webdriver setup completed for LoginPageTest
+2026-11-22 13:44:08 [TestNG-test-OrangeHRMTest-2] INFO  com.orangehrm.base.BaseClass - The element 'Login' is displayed
+2026-11-22 13:44:08 [TestNG-test-OrangeHRMTest-5] INFO  com.orangehrm.base.BaseClass - Waiting for the element 'password' to be visible...
+2026-11-22 13:44:08 [TestNG-test-OrangeHRMTest-1] INFO  com.orangehrm.base.BaseClass - Entered Text for the element 'username'
+2026-11-22 13:44:08 [TestNG-test-OrangeHRMTest-3] INFO  com.orangehrm.base.BaseClass - Waiting for the element 'username' to be visible...
+2026-11-22 13:44:08 [TestNG-test-OrangeHRMTest-5] INFO  com.orangehrm.base.BaseClass - Border applied for the element 'password'
+2026-11-22 13:44:08 [TestNG-test-OrangeHRMTest-3] INFO  com.orangehrm.base.BaseClass - Border applied for the element 'username'
+2026-11-22 13:44:08 [TestNG-test-OrangeHRMTest-1] INFO  com.orangehrm.base.BaseClass - Waiting for the element 'password' to be visible...
+2026-11-22 13:44:08 [TestNG-test-OrangeHRMTest-1] INFO  com.orangehrm.base.BaseClass - Border applied for the element 'password'
+2026-11-22 13:44:08 [TestNG-test-OrangeHRMTest-5] INFO  com.orangehrm.base.BaseClass - Entered Text for the element 'password'
+2026-11-22 13:44:08 [TestNG-test-OrangeHRMTest-3] INFO  com.orangehrm.base.BaseClass - Entered Text for the element 'username'
+2026-11-22 13:44:08 [TestNG-test-OrangeHRMTest-1] INFO  com.orangehrm.base.BaseClass - Entered Text for the element 'password'
+2026-11-22 13:44:08 [TestNG-test-OrangeHRMTest-5] INFO  com.orangehrm.base.BaseClass - Waiting for the element 'Login' to be clickable...
+2026-11-22 13:44:08 [TestNG-test-OrangeHRMTest-3] INFO  com.orangehrm.base.BaseClass - Waiting for the element 'password' to be visible...
+2026-11-22 13:44:08 [TestNG-test-OrangeHRMTest-5] INFO  com.orangehrm.base.BaseClass - Border applied for the element 'Login'
+2026-11-22 13:44:08 [TestNG-test-OrangeHRMTest-3] INFO  com.orangehrm.base.BaseClass - Border applied for the element 'password'
+2026-11-22 13:44:08 [TestNG-test-OrangeHRMTest-2] INFO  com.orangehrm.base.BaseClass - Teardown completed for LoginPageTest
+2026-11-22 13:44:08 [TestNG-test-OrangeHRMTest-5] INFO  com.orangehrm.base.BaseClass - The element Login is clicked.
+2026-11-22 13:44:08 [TestNG-test-OrangeHRMTest-1] INFO  com.orangehrm.base.BaseClass - Waiting for the element 'Login' to be clickable...
+2026-11-22 13:44:08 [TestNG-test-OrangeHRMTest-1] INFO  com.orangehrm.base.BaseClass - Border applied for the element 'Login'
+2026-11-22 13:44:08 [TestNG-test-OrangeHRMTest-3] INFO  com.orangehrm.base.BaseClass - Entered Text for the element 'password'
+2026-11-22 13:44:08 [TestNG-test-OrangeHRMTest-5] INFO  com.orangehrm.base.BaseClass - Border applied for the element 'Login'
+2026-11-22 13:44:09 [TestNG-test-OrangeHRMTest-1] INFO  com.orangehrm.base.BaseClass - The element Login is clicked.
+2026-11-22 13:44:09 [TestNG-test-OrangeHRMTest-3] INFO  com.orangehrm.base.BaseClass - Waiting for the element 'Login' to be clickable...
+2026-11-22 13:44:09 [TestNG-test-OrangeHRMTest-1] INFO  com.orangehrm.base.BaseClass - Border applied for the element 'Login'
+2026-11-22 13:44:09 [TestNG-test-OrangeHRMTest-3] INFO  com.orangehrm.base.BaseClass - Border applied for the element 'Login'
+2026-11-22 13:44:09 [TestNG-test-OrangeHRMTest-3] INFO  com.orangehrm.base.BaseClass - The element Login is clicked.
+2026-11-22 13:44:09 [TestNG-test-OrangeHRMTest-3] INFO  com.orangehrm.base.BaseClass - Border applied for the element 'Login'
+2026-11-22 13:44:09 [TestNG-test-OrangeHRMTest-4] INFO  com.orangehrm.base.BaseClass - Waiting for the element 'Dashboard' to be visible...
+2026-11-22 13:44:09 [TestNG-test-OrangeHRMTest-4] INFO  com.orangehrm.base.BaseClass - Border applied for the element 'Dashboard'
+2026-11-22 13:44:09 [TestNG-test-OrangeHRMTest-4] INFO  com.orangehrm.base.BaseClass - The element 'Dashboard' is displayed
+2026-11-22 13:44:09 [TestNG-test-OrangeHRMTest-4] INFO  com.orangehrm.base.BaseClass - Waiting for the element 'oxd-icon bi-caret-down-fill oxd-userdropdown-icon' to be clickable...
+2026-11-22 13:44:10 [TestNG-test-OrangeHRMTest-4] INFO  com.orangehrm.base.BaseClass - Border applied for the element 'oxd-icon bi-caret-down-fill oxd-userdropdown-icon'
+2026-11-22 13:44:10 [TestNG-test-OrangeHRMTest-4] INFO  com.orangehrm.base.BaseClass - The element oxd-icon bi-caret-down-fill oxd-userdropdown-icon is clicked.
+2026-11-22 13:44:10 [TestNG-test-OrangeHRMTest-4] INFO  com.orangehrm.base.BaseClass - Border applied for the element 'oxd-icon bi-caret-down-fill oxd-userdropdown-icon'
+2026-11-22 13:44:10 [TestNG-test-OrangeHRMTest-5] INFO  com.orangehrm.base.BaseClass - Waiting for the element 'Invalid credentials' to be visible...
+2026-11-22 13:44:10 [TestNG-test-OrangeHRMTest-5] INFO  com.orangehrm.base.BaseClass - Border applied for the element 'Invalid credentials'
+2026-11-22 13:44:10 [TestNG-test-OrangeHRMTest-5] INFO  com.orangehrm.base.BaseClass - Text compared for the element 'Invalid credentials'
+2026-11-22 13:44:10 [TestNG-test-OrangeHRMTest-1] INFO  com.orangehrm.base.BaseClass - Waiting for the element 'Dashboard' to be visible...
+2026-11-22 13:44:10 [TestNG-test-OrangeHRMTest-1] INFO  com.orangehrm.base.BaseClass - Border applied for the element 'Dashboard'
+2026-11-22 13:44:10 [TestNG-test-OrangeHRMTest-1] INFO  com.orangehrm.base.BaseClass - The element 'Dashboard' is displayed
+2026-11-22 13:44:10 [TestNG-test-OrangeHRMTest-3] INFO  com.orangehrm.base.BaseClass - Waiting for the element 'Dashboard' to be visible...
+2026-11-22 13:44:10 [TestNG-test-OrangeHRMTest-1] INFO  com.orangehrm.base.BaseClass - Waiting for the element 'Dashboard' to be visible...
+2026-11-22 13:44:10 [TestNG-test-OrangeHRMTest-4] INFO  com.orangehrm.base.BaseClass - Waiting for the element 'Logout' to be clickable...
+2026-11-22 13:44:10 [TestNG-test-OrangeHRMTest-3] INFO  com.orangehrm.base.BaseClass - Border applied for the element 'Dashboard'
+2026-11-22 13:44:10 [TestNG-test-OrangeHRMTest-3] INFO  com.orangehrm.base.BaseClass - The element 'Dashboard' is displayed
+2026-11-22 13:44:10 [TestNG-test-OrangeHRMTest-4] INFO  com.orangehrm.base.BaseClass - Border applied for the element 'Logout'
+2026-11-22 13:44:10 [TestNG-test-OrangeHRMTest-4] INFO  com.orangehrm.base.BaseClass - The element Logout is clicked.
+2026-11-22 13:44:10 [TestNG-test-OrangeHRMTest-1] INFO  com.orangehrm.base.BaseClass - Border applied for the element 'Dashboard'
+2026-11-22 13:44:10 [TestNG-test-OrangeHRMTest-5] INFO  com.orangehrm.base.BaseClass - Teardown completed for LoginPageTest
+2026-11-22 13:44:10 [TestNG-test-OrangeHRMTest-1] INFO  com.orangehrm.base.BaseClass - The element 'Dashboard' is displayed
+2026-11-22 13:44:11 [TestNG-test-OrangeHRMTest-4] INFO  com.orangehrm.base.BaseClass - Border applied for the element 'Logout'
+2026-11-22 13:44:11 [TestNG-test-OrangeHRMTest-3] INFO  com.orangehrm.base.BaseClass - Teardown completed for LoginPageTest
+2026-11-22 13:44:11 [TestNG-test-OrangeHRMTest-1] INFO  com.orangehrm.base.BaseClass - Teardown completed for HomePageTest
+2026-11-22 13:44:12 [TestNG-test-OrangeHRMTest-4] INFO  com.orangehrm.base.BaseClass - Waiting for the element 'Login' to be visible...
+2026-11-22 13:44:12 [TestNG-test-OrangeHRMTest-4] INFO  com.orangehrm.base.BaseClass - Border applied for the element 'Login'
+2026-11-22 13:44:12 [TestNG-test-OrangeHRMTest-4] INFO  com.orangehrm.base.BaseClass - The element 'Login' is displayed
+2026-11-22 13:44:12 [TestNG-test-OrangeHRMTest-4] INFO  com.orangehrm.base.BaseClass - Teardown completed for LoginPageTest
