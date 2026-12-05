@@ -23,7 +23,7 @@ public class LoginPage {
 
     public LoginPage(){
 
-        this.driver = BaseClass.getDriver();
+        driver = BaseClass.getDriver();
         this.actionDriver=BaseClass.getActionDriver();
     }
 

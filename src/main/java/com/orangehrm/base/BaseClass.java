@@ -1,14 +1,18 @@
 package com.orangehrm.base;
 
 import com.orangehrm.actiondriver.ActionDriver;
+import com.orangehrm.listeners.TestListener;
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.chrome.ChromeDriver;
+import org.openqa.selenium.chrome.ChromeOptions;
 import org.openqa.selenium.edge.EdgeDriver;
+import org.openqa.selenium.edge.EdgeOptions;
 import org.testng.annotations.AfterMethod;
 import org.testng.annotations.BeforeMethod;
 import org.testng.annotations.BeforeSuite;
+import org.testng.annotations.Listeners;
 
 import java.io.FileInputStream;
 import java.io.IOException;
@@ -17,6 +21,7 @@ import java.util.Properties;
 import java.util.concurrent.TimeUnit;
 import java.util.concurrent.locks.LockSupport;
 
+@Listeners(TestListener.class)
 public class BaseClass {
 
     protected static Properties prop; //define this variable as static or else BasicTest2 will fail
@@ -48,6 +53,9 @@ public class BaseClass {
         //Launch browser
         String browser = prop.getProperty("browser");
 
+//        EdgeOptions options = new EdgeOptions();
+//        options.addArguments("--headless");
+
         if (browser.equalsIgnoreCase("chrome"))
         {
             driver.set(new ChromeDriver());
@@ -56,17 +64,17 @@ public class BaseClass {
         {
             driver.set(new EdgeDriver());
         }
+
+
+
         setActionDriver(new ActionDriver(getDriver()));
         logger.info("Browser Launch completed for "+this.getClass().getSimpleName());
     }
 
     private void configBrowser(){
-        //Set timeout and size
-        int seconds = Integer.parseInt(prop.getProperty("implicit.wait"));
-        getDriver().manage().timeouts().implicitlyWait(Duration.ofSeconds(seconds));
         getDriver().manage().window().maximize();
         try {
-            getDriver().get(prop.getProperty("url"));
+            getDriver().get(prop.getProperty("url_local"));
         }
         catch (Exception e)
         {
