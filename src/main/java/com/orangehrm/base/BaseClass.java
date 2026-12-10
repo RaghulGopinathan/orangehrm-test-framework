@@ -13,6 +13,7 @@ import org.testng.annotations.AfterMethod;
 import org.testng.annotations.BeforeMethod;
 import org.testng.annotations.BeforeSuite;
 import org.testng.annotations.Listeners;
+import org.testng.asserts.SoftAssert;
 
 import java.io.FileInputStream;
 import java.io.IOException;
@@ -27,6 +28,9 @@ public class BaseClass {
     protected static Properties prop; //define this variable as static or else BasicTest2 will fail
     private static ThreadLocal<WebDriver> driver = new ThreadLocal<>();
     private static ThreadLocal<ActionDriver> actionDriver = new ThreadLocal<>();
+    private static ThreadLocal<SoftAssert> softAssert = ThreadLocal.withInitial(SoftAssert::new);//Instead of manually intializing softAssert we can use this
+    //private static ThreadLocal<SoftAssert> softAssert = new ThreadLocal<>(); softAssert.set(new SoftAssert()); both are one and the same
+
     public static Logger logger;
 
     @BeforeSuite
@@ -48,13 +52,16 @@ public class BaseClass {
         logger.info("Webdriver setup completed for "+this.getClass().getSimpleName());
     }
 
+    public static SoftAssert getSoftAssert(){
+        return softAssert.get();
 
+    }
     private void launchBrowser(){
         //Launch browser
         String browser = prop.getProperty("browser");
 
-//        EdgeOptions options = new EdgeOptions();
-//        options.addArguments("--headless");
+        EdgeOptions options = new EdgeOptions();
+        options.addArguments("--headless");
 
         if (browser.equalsIgnoreCase("chrome"))
         {
@@ -62,7 +69,7 @@ public class BaseClass {
         }
         else
         {
-            driver.set(new EdgeDriver());
+            driver.set(new EdgeDriver(options));
         }
 
 
