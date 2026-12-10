@@ -73,9 +73,18 @@ public class ExtentManager {
         attachScreenshot(driver,screenShotMessage);
     }
 
+    public static void logPassAPI(String logMessage)
+    {
+        getTest().pass(logMessage);
+    }
+
     public static void logFail(WebDriver driver,String logMessage, String screenShotMessage){
         getTest().fail(logMessage);
         attachScreenshot(driver,screenShotMessage);
+    }
+
+    public static void logFailAPI(String logMessage) {
+        getTest().fail(logMessage);
     }
 
     public static void logSkip(String logMessage){
