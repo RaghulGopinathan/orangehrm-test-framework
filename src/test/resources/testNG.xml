@@ -5,8 +5,7 @@
     </listeners>
     <test name="OrangeHRMTest">
         <classes>
-            <class name="com.orangehrm.tests.HomePageTest"></class>
-            <class name="com.orangehrm.tests.LoginPageTest"></class>
+            <class name="com.orangehrm.tests.APITest"></class>
         </classes>
     </test>
 </suite>
