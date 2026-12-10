@@ -1,14 +1,19 @@
 package com.orangehrm.base;
 
 import com.orangehrm.actiondriver.ActionDriver;
+import com.orangehrm.listeners.TestListener;
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.chrome.ChromeDriver;
+import org.openqa.selenium.chrome.ChromeOptions;
 import org.openqa.selenium.edge.EdgeDriver;
+import org.openqa.selenium.edge.EdgeOptions;
 import org.testng.annotations.AfterMethod;
 import org.testng.annotations.BeforeMethod;
 import org.testng.annotations.BeforeSuite;
+import org.testng.annotations.Listeners;
+import org.testng.asserts.SoftAssert;
 
 import java.io.FileInputStream;
 import java.io.IOException;
@@ -17,11 +22,15 @@ import java.util.Properties;
 import java.util.concurrent.TimeUnit;
 import java.util.concurrent.locks.LockSupport;
 
+@Listeners(TestListener.class)
 public class BaseClass {
 
     protected static Properties prop; //define this variable as static or else BasicTest2 will fail
     private static ThreadLocal<WebDriver> driver = new ThreadLocal<>();
     private static ThreadLocal<ActionDriver> actionDriver = new ThreadLocal<>();
+    private static ThreadLocal<SoftAssert> softAssert = ThreadLocal.withInitial(SoftAssert::new);//Instead of manually intializing softAssert we can use this
+    //private static ThreadLocal<SoftAssert> softAssert = new ThreadLocal<>(); softAssert.set(new SoftAssert()); both are one and the same
+
     public static Logger logger;
 
     @BeforeSuite
@@ -31,22 +40,28 @@ public class BaseClass {
         prop = new Properties();
         FileInputStream fileInputStream = new FileInputStream("src/main/resources/config.properties");
         prop.load(fileInputStream);
-        logger.info("Properties file Loaded for "+this.getClass().getSimpleName());
+        logger.info("Properties file loaded successfully!");
     }
 
     @BeforeMethod
     public void setup() throws IOException {
-        logger.info("Thread created for "+this.getClass().getSimpleName()+",Thread Id: "+Thread.currentThread().threadId());
+        logger.info("Thread created for "+this.getClass().getSimpleName()+",Id: "+Thread.currentThread().threadId());
         launchBrowser();
         configBrowser();
         staticWait(5);
         logger.info("Webdriver setup completed for "+this.getClass().getSimpleName());
     }
 
+    public static SoftAssert getSoftAssert(){
+        return softAssert.get();
 
+    }
     private void launchBrowser(){
         //Launch browser
         String browser = prop.getProperty("browser");
+
+        EdgeOptions options = new EdgeOptions();
+        options.addArguments("--headless");
 
         if (browser.equalsIgnoreCase("chrome"))
         {
@@ -54,19 +69,19 @@ public class BaseClass {
         }
         else
         {
-            driver.set(new EdgeDriver());
+            driver.set(new EdgeDriver(options));
         }
+
+
+
         setActionDriver(new ActionDriver(getDriver()));
-        logger.info("Browser Launched for "+this.getClass().getSimpleName());
+        logger.info("Browser Launch completed for "+this.getClass().getSimpleName());
     }
 
     private void configBrowser(){
-        //Set timeout and size
-        int seconds = Integer.parseInt(prop.getProperty("implicit.wait"));
-        getDriver().manage().timeouts().implicitlyWait(Duration.ofSeconds(seconds));
         getDriver().manage().window().maximize();
         try {
-            getDriver().get(prop.getProperty("url"));
+            getDriver().get(prop.getProperty("url_local"));
         }
         catch (Exception e)
         {

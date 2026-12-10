@@ -1,10 +1,11 @@
 <?xml version="1.0" encoding="UTF-8" ?>
 <suite name ="OrangeHRMSuite" thread-count="5" parallel="methods">
+    <listeners>
+        <listener class-name="com.orangehrm.listeners.TestListener"></listener>
+    </listeners>
     <test name="OrangeHRMTest">
         <classes>
-            <class name="com.orangehrm.tests.BasicTest"></class>
-            <class name="com.orangehrm.tests.LoginPageTest"></class>
-            <class name="com.orangehrm.tests.HomePageTest"></class>
+            <class name="com.orangehrm.tests.APITest"></class>
         </classes>
     </test>
 </suite>
