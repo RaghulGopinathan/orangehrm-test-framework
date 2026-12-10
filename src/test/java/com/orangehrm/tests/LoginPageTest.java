@@ -22,7 +22,10 @@ public class LoginPageTest extends BaseClass {
 
     @Test(priority = 1)
     public void verifyPageTitle(){
-        Assert.assertTrue(loginPage.get().getPageTitle());
+        Assert.assertFalse(loginPage.get().getPageTitle());
+
+
+        System.out.println("This statement will not get executed in case of Hard assertion");
     }
 
     @Test(priority = 2,dataProvider = "validLoginData", dataProviderClass = DataProviders.class)

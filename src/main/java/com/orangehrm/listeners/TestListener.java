@@ -14,12 +14,27 @@ public class TestListener implements ITestListener {
 
     @Override
     public void onTestSuccess(ITestResult result) {
-        ExtentManager.logPass(BaseClass.getDriver(),"Test passed successfully!","Screenshot:");
+        if(!result.getTestClass().getName().toLowerCase().contains("api"))
+        {
+            ExtentManager.logPass(BaseClass.getDriver(),"Test passed successfully!","Screenshot:");
+        }
+        else
+        {
+            ExtentManager.logPassAPI("Test passed successfully!");
+        }
+
     }
 
     @Override
     public void onTestFailure(ITestResult result) {
-        ExtentManager.logFail(BaseClass.getDriver(),"Test Failed!","Screenshot:");
+        if(!result.getTestClass().getName().toLowerCase().contains("api"))
+        {
+            ExtentManager.logFail(BaseClass.getDriver(),"Test Failed!","Screenshot:");
+        }
+        else
+        {
+            ExtentManager.logFailAPI("Test Failed!");
+        }
 
     }
 

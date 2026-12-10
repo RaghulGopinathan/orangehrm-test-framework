@@ -34,6 +34,7 @@ public class HomePage {
         return actionDriver.isDisplayed(dashboardHeader) && actionDriver.isDisplayed(homepageSearch);
     }
 
+    //DB Verification Test
     public boolean searchEmployee(String empId){
         actionDriver.click(pim);
         actionDriver.isDisplayed(employeeListHeader);
