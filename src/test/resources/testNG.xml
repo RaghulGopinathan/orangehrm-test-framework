@@ -6,6 +6,7 @@
     <test name="OrangeHRMTest">
         <classes>
             <class name="com.orangehrm.tests.BasicTest"></class>
+            <class name="com.orangehrm.tests.HomePageTest"></class>
         </classes>
     </test>
 </suite>
