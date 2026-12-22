@@ -5,6 +5,7 @@ import org.testng.Assert;
 import org.testng.annotations.Test;
 
 public class BasicTest extends BaseClass {
+    //configured ngrok
     @Test
     public void basicTest() {
         String title = BaseClass.getDriver().getTitle();

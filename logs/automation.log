@@ -1,7 +1,7 @@
-2026-12-20 13:42:17 [main] INFO  com.orangehrm.base.BaseClass - Properties file loaded successfully!
-2026-12-20 13:42:17 [TestNG-test-OrangeHRMTest-1] INFO  com.orangehrm.base.BaseClass - Thread created for BasicTest,Id: 48
-2026-12-20 13:42:18 [TestNG-test-OrangeHRMTest-1] INFO  com.orangehrm.actiondriver.ActionDriver - ActionDriver initialization completed
-2026-12-20 13:42:18 [TestNG-test-OrangeHRMTest-1] INFO  com.orangehrm.base.BaseClass - Browser Launch completed for BasicTest
-2026-12-20 13:42:19 [TestNG-test-OrangeHRMTest-1] INFO  com.orangehrm.base.BaseClass - Browser Configuration complete for BasicTest
-2026-12-20 13:42:24 [TestNG-test-OrangeHRMTest-1] INFO  com.orangehrm.base.BaseClass - Webdriver setup completed for BasicTest
-2026-12-20 13:42:24 [TestNG-test-OrangeHRMTest-1] INFO  com.orangehrm.base.BaseClass - Teardown completed for BasicTest
+2026-12-22 10:52:05 [main] INFO  com.orangehrm.base.BaseClass - Properties file loaded successfully!
+2026-12-22 10:52:05 [main] INFO  com.orangehrm.base.BaseClass - Thread created for BasicTest,Id: 3
+2026-12-22 10:52:06 [main] INFO  com.orangehrm.actiondriver.ActionDriver - ActionDriver initialization completed
+2026-12-22 10:52:06 [main] INFO  com.orangehrm.base.BaseClass - Browser Launch completed for BasicTest
+2026-12-22 10:52:07 [main] INFO  com.orangehrm.base.BaseClass - Browser Configuration complete for BasicTest
+2026-12-22 10:52:12 [main] INFO  com.orangehrm.base.BaseClass - Webdriver setup completed for BasicTest
+2026-12-22 10:52:12 [main] INFO  com.orangehrm.base.BaseClass - Teardown completed for BasicTest
