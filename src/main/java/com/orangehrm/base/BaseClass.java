@@ -40,6 +40,18 @@ public class BaseClass {
         prop = new Properties();
         FileInputStream fileInputStream = new FileInputStream("src/main/resources/config.properties");
         prop.load(fileInputStream);
+
+        // Values from Jenkins (environment variables or -D options) replace the file's values
+        for (String key : prop.stringPropertyNames()) {
+            String sysValue = System.getProperty(key);                                   // e.g. -Dpassword=...
+            String envValue = System.getenv(key.toUpperCase().replace('.', '_'));        // e.g. PASSWORD=...
+            if (sysValue != null && !sysValue.isBlank()) {
+                prop.setProperty(key, sysValue);
+            } else if (envValue != null && !envValue.isBlank()) {
+                prop.setProperty(key, envValue);
+            }
+        }
+
         logger.info("Properties file loaded successfully!");
     }
 
