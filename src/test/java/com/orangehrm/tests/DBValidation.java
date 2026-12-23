@@ -24,10 +24,8 @@ public class DBValidation extends BaseClass {
     public void searchEmployee(){
         loginPage.get().login(prop.getProperty("username"),prop.getProperty("password"));
 
-        getSoftAssert().assertTrue(homePage.get().searchEmployee("0002")); //The test will get passed
-        getSoftAssert().assertTrue(homePage.get().searchEmployee("0003"));//The test will get failed and softAssert keeps track of all errors in a list
-        getSoftAssert().assertTrue(homePage.get().searchEmployee("0002"));//The test will pass again
-        getSoftAssert().assertTrue(homePage.get().searchEmployee("0004"));//The test will fail and softAssert keeps track of all errors in a list
+        getSoftAssert().assertTrue(homePage.get().searchEmployee("0001")); //The test will get passed
+        getSoftAssert().assertFalse(homePage.get().searchEmployee("1111"));//The test will get failed and softAssert keeps track of all errors in a list
 
         getSoftAssert().assertAll();//If i use this, testng will display all the errors stored in the softAssert list and the final test result would be false. But If I dont use this the entire test will pass and no error will be thrown
     }

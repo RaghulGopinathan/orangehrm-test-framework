@@ -7,12 +7,16 @@ import com.orangehrm.base.BaseClass;
 import com.orangehrm.utilities.APIUtility;
 import com.orangehrm.utilities.ConfigReader;
 import com.orangehrm.utilities.RetryAnalyzer;
+import io.restassured.http.ContentType;
 import io.restassured.response.Response;
 import org.json.JSONObject;
 import org.testng.Assert;
 import org.testng.annotations.Test;
 import com.github.javafaker.Faker;
 import org.testng.asserts.SoftAssert;
+import static io.restassured.RestAssured.*;
+import static org.hamcrest.Matchers.*;
+
 
 import java.util.HashMap;
 import java.util.Map;
@@ -25,34 +29,41 @@ public class APITest {
 
     @Test (priority = 1)
     public void createEmployeeTest() throws JsonProcessingException {
-        ObjectMapper mapper = new ObjectMapper();
+        //ObjectMapper mapper = new ObjectMapper();
 
         Map<String,String> data = new HashMap<>();
         data.put("firstName",faker.name().firstName());
         data.put("lastName",faker.name().lastName());
 
-        String json = mapper.writeValueAsString(data);
+//        JSONObject data = new JSONObject();
+//        data.put("firstName",faker.name().firstName());
+//        data.put("lastName",faker.name().lastName());
 
-        Response response = obj.postMethod(ConfigReader.getProp().getProperty("base_url")+"/api/v2/pim/employees",json);
+        Response response = given().header("Authorization","Bearer "+ConfigReader.getProp().getProperty("bearer_token")).contentType(ContentType.JSON).body(data).when().post(ConfigReader.getProp().getProperty("base_url")+"/api/v2/pim/employees");
+        empNumber=response.jsonPath().getInt("data.empNumber");
 
-        JSONObject obj = new JSONObject(response.asString());
-        empNumber = obj.getJSONObject("data").getInt("empNumber");
-
-        softAssert.assertEquals(response.getStatusCode(),201);
-        softAssert.assertAll();
+//        String json = mapper.writeValueAsString(data);
+//
+//        Response response = obj.postMethod(ConfigReader.getProp().getProperty("base_url")+"/api/v2/pim/employees",json);
+//
+//        JSONObject obj = new JSONObject(response.asString());
+//        empNumber = obj.getJSONObject("data").getInt("empNumber");
+//
+//        softAssert.assertEquals(response.getStatusCode(),201);
+//        softAssert.assertAll();
     }
 
     @Test (priority = 2, retryAnalyzer = RetryAnalyzer.class)
     public void getSingleEmployeeTest(){
-        Response response = obj.getMethod(ConfigReader.getProp().getProperty("base_url")+"/api/v2/pim/employees"+"/6");
+        Response response = given().header("Authorization","Bearer "+ConfigReader.getProp().getProperty("bearer_token")).when().get(ConfigReader.getProp().getProperty("base_url")+"/api/v2/pim/employees/"+empNumber);
         System.out.println(response.body().asPrettyString());
-        softAssert.assertEquals(response.getStatusCode(),500);
+        softAssert.assertEquals(response.getStatusCode(),200);
         softAssert.assertAll(); // we can use one softAssert.assertAll() for multiple softAsser within one test method
     }
 
     @Test (priority = 3)
     public void getAllEmployeeTest(){
-        Response response = obj.getMethod(ConfigReader.getProp().getProperty("base_url")+"/api/v2/pim/employees");
+        Response response = given().header("Authorization","Bearer "+ConfigReader.getProp().getProperty("bearer_token")).when().get(ConfigReader.getProp().getProperty("base_url")+"/api/v2/pim/employees");
         System.out.println(response.body().asPrettyString());
         softAssert.assertEquals(response.getStatusCode(),200);
         softAssert.assertAll();

@@ -37,18 +37,18 @@ public class LoginPage {
 
     }
 
-    public void login(String username, String password){
+    public boolean login(String username, String password){
         actionDriver.enterText(usernameField,username);
         actionDriver.enterText(passwordField,password);
         actionDriver.click(loginBtnField);
-        actionDriver.isDisplayed(homePageHeader);
+        return actionDriver.isDisplayed(homePageHeader);
     }
 
-    public void logout(String username, String password){
+    public boolean logout(String username, String password){
         login(username,password);
         actionDriver.click(dropDownIcon);
         actionDriver.click(logoutBtnField);
-        actionDriver.isDisplayed(loginHeaderField);
+        return actionDriver.isDisplayed(loginHeaderField);
     }
 
     public boolean invalidLogin(String username, String password){

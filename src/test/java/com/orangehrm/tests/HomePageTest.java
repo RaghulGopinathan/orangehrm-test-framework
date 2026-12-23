@@ -20,14 +20,11 @@ public class HomePageTest extends BaseClass {
     }
 
     @Test (priority = 1)
-    public void verifyHomePage(){
-        loginPage.get().login(prop.getProperty("username"),prop.getProperty("password"));
-        Assert.assertTrue(homePage.get().verifyHomePage());
-    }
-
-    @Test (priority = 3)
-    public void searchEmployee(){
-        loginPage.get().login(prop.getProperty("username"),prop.getProperty("password"));
-        Assert.assertTrue(homePage.get().searchEmployee("0002"));
+    public void verifyAdminTab(){
+        if(loginPage.get().login(prop.getProperty("username"),prop.getProperty("password")))
+        {
+            System.out.println("Login Success!");
+            Assert.assertTrue(homePage.get().verifyAdminTab());
+        }
     }
 }

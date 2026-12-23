@@ -1,7 +1,36 @@
-2026-12-22 10:52:05 [main] INFO  com.orangehrm.base.BaseClass - Properties file loaded successfully!
-2026-12-22 10:52:05 [main] INFO  com.orangehrm.base.BaseClass - Thread created for BasicTest,Id: 3
-2026-12-22 10:52:06 [main] INFO  com.orangehrm.actiondriver.ActionDriver - ActionDriver initialization completed
-2026-12-22 10:52:06 [main] INFO  com.orangehrm.base.BaseClass - Browser Launch completed for BasicTest
-2026-12-22 10:52:07 [main] INFO  com.orangehrm.base.BaseClass - Browser Configuration complete for BasicTest
-2026-12-22 10:52:12 [main] INFO  com.orangehrm.base.BaseClass - Webdriver setup completed for BasicTest
-2026-12-22 10:52:12 [main] INFO  com.orangehrm.base.BaseClass - Teardown completed for BasicTest
+2026-12-24 04:16:18 [main] INFO  com.orangehrm.base.BaseClass - Properties file loaded successfully!
+2026-12-24 04:16:18 [main] INFO  com.orangehrm.base.BaseClass - Thread created for DBValidation,Id: 3
+2026-12-24 04:16:20 [main] INFO  com.orangehrm.actiondriver.ActionDriver - ActionDriver initialization completed
+2026-12-24 04:16:20 [main] INFO  com.orangehrm.base.BaseClass - Browser Launch completed for DBValidation
+2026-12-24 04:16:21 [main] INFO  com.orangehrm.base.BaseClass - Browser Configuration complete for DBValidation
+2026-12-24 04:16:26 [main] INFO  com.orangehrm.base.BaseClass - Webdriver setup completed for DBValidation
+2026-12-24 04:16:26 [main] INFO  com.orangehrm.actiondriver.ActionDriver - Border applied for the element 'username'
+2026-12-24 04:16:26 [main] INFO  com.orangehrm.actiondriver.ActionDriver - Entered Text for the element 'username'
+2026-12-24 04:16:26 [main] INFO  com.orangehrm.actiondriver.ActionDriver - Border applied for the element 'password'
+2026-12-24 04:16:27 [main] INFO  com.orangehrm.actiondriver.ActionDriver - Entered Text for the element 'password'
+2026-12-24 04:16:27 [main] INFO  com.orangehrm.actiondriver.ActionDriver - Border applied for the element 'Login'
+2026-12-24 04:16:27 [main] INFO  com.orangehrm.actiondriver.ActionDriver - The element Login is clicked.
+2026-12-24 04:16:28 [main] INFO  com.orangehrm.actiondriver.ActionDriver - Border applied for the element 'Dashboard'
+2026-12-24 04:16:29 [main] INFO  com.orangehrm.actiondriver.ActionDriver - The element 'Dashboard' is displayed
+2026-12-24 04:16:29 [main] INFO  com.orangehrm.actiondriver.ActionDriver - Border applied for the element 'PIM'
+2026-12-24 04:16:29 [main] INFO  com.orangehrm.actiondriver.ActionDriver - The element PIM is clicked.
+2026-12-24 04:16:30 [main] INFO  com.orangehrm.actiondriver.ActionDriver - Border applied for the element 'Employee Information'
+2026-12-24 04:16:30 [main] INFO  com.orangehrm.actiondriver.ActionDriver - The element 'Employee Information' is displayed
+2026-12-24 04:16:30 [main] INFO  com.orangehrm.actiondriver.ActionDriver - Border applied for the element 'oxd-input oxd-input--active'
+2026-12-24 04:16:31 [main] INFO  com.orangehrm.actiondriver.ActionDriver - Entered Text for the element 'oxd-input oxd-input--focus'
+2026-12-24 04:16:31 [main] INFO  com.orangehrm.actiondriver.ActionDriver - Border applied for the element 'Search'
+2026-12-24 04:16:31 [main] INFO  com.orangehrm.actiondriver.ActionDriver - The element Search is clicked.
+2026-12-24 04:16:32 [main] INFO  com.orangehrm.utilities.DBConnection - Initializing DB connection
+2026-12-24 04:16:33 [main] INFO  com.orangehrm.utilities.DBConnection - DB Connection successful..
+2026-12-24 04:16:33 [main] INFO  com.orangehrm.utilities.DBConnection - Employee details fetched
+2026-12-24 04:16:33 [main] INFO  com.orangehrm.actiondriver.ActionDriver - Border applied for the element 'PIM'
+2026-12-24 04:16:33 [main] INFO  com.orangehrm.actiondriver.ActionDriver - The element PIM is clicked.
+2026-12-24 04:16:34 [main] INFO  com.orangehrm.actiondriver.ActionDriver - Border applied for the element 'Employee Information'
+2026-12-24 04:16:34 [main] INFO  com.orangehrm.actiondriver.ActionDriver - The element 'Employee Information' is displayed
+2026-12-24 04:16:34 [main] INFO  com.orangehrm.actiondriver.ActionDriver - Border applied for the element 'oxd-input oxd-input--active'
+2026-12-24 04:16:35 [main] INFO  com.orangehrm.actiondriver.ActionDriver - Entered Text for the element 'oxd-input oxd-input--focus'
+2026-12-24 04:16:35 [main] INFO  com.orangehrm.actiondriver.ActionDriver - Border applied for the element 'Search'
+2026-12-24 04:16:35 [main] INFO  com.orangehrm.actiondriver.ActionDriver - The element Search is clicked.
+2026-12-24 04:16:40 [main] INFO  com.orangehrm.utilities.DBConnection - Initializing DB connection
+2026-12-24 04:16:41 [main] INFO  com.orangehrm.utilities.DBConnection - DB Connection successful..
+2026-12-24 04:16:41 [main] INFO  com.orangehrm.base.BaseClass - Teardown completed for DBValidation

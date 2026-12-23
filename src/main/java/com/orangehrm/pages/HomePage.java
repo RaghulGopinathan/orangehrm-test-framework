@@ -24,14 +24,17 @@ public class HomePage {
     private By employeeIdTextBox = By.xpath("//label[text()='Employee Id']/../following-sibling::div/input");
     private By employeeListSearch = By.xpath("//button[@type='submit']");
     private By searchResult = By.xpath("//div[@class='oxd-table-cell oxd-padding-cell'][3]//div");
+    private By adminTab = By.xpath("//span[@class='oxd-text oxd-text--span oxd-main-menu-item--name' and text()='Admin']");
+    private By adminTitle = By.xpath("//span[@class='oxd-topbar-header-breadcrumb']//h6[text()='Admin']");
     //Constructor
     public HomePage(){
         driver = BaseClass.getDriver();
         actionDriver=BaseClass.getActionDriver();
     }
 
-    public boolean verifyHomePage(){
-        return actionDriver.isDisplayed(dashboardHeader) && actionDriver.isDisplayed(homepageSearch);
+    public boolean verifyAdminTab(){
+        actionDriver.click(adminTab);
+        return actionDriver.isDisplayed(adminTitle);
     }
 
     //DB Verification Test
